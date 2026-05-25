@@ -1,0 +1,7 @@
+.venv
+.vscode
+__pycache__
+tests/
+results/
+sources/students.xlsx
+sources/recovered.xlsx

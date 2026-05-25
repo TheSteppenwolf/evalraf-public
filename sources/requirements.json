@@ -1,0 +1,6 @@
+{
+    "programs": ["Q361"],    
+    "actual_period": 204061,    
+    "periods_to_ignore": [204066],
+    "subjects_to_ignore": ["N0140"]
+}
